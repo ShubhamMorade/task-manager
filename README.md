@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+HEAD
 # Task Manager
 
 A simple full-stack task manager. Django REST API on the backend, a basic React app on the frontend.
@@ -90,6 +90,6 @@ Make sure the Django server is running first, otherwise the task list and form w
 - Styling is intentionally minimal (no CSS framework) — just enough to make the form, filter and list usable.
 - The seed command (`seed_tasks`) skips inserting data if tasks already exist, so it's safe to run more than once.
 - SQLite's `db.sqlite3` is not committed to the repo; it gets created the first time you run `migrate`.
-=======
+
 # task-manager
 >>>>>>> 1dc490ab060f9dc019848dc0e78d117e69df103c
